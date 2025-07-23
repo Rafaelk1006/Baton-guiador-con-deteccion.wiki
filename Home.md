@@ -1,12 +1,11 @@
 # BASTÓN GUIADOR 
+## Participantes
 
-Julián Felipe Acosta Pineda
+* Julián Felipe Acosta Pineda
 
-Rafael Antonio Alzate Contreras
+* Rafael Antonio Alzate Contreras
 
-Yeiner Esteban Hernandez Samboni
-***
-
+* Yeiner Esteban Hernandez Samboni
 
 
 ## Introducción 
@@ -19,6 +18,7 @@ Bastón inteligente, Discapacidad visual, MicroPython, ESP32, Sensor ultrasónic
 ## Poster
 
 [Poster Don Baston.pptx](https://github.com/user-attachments/files/21378666/Poster.Don.Baston.pptx)
+![Poster Don Baston](https://github.com/user-attachments/assets/26f587f4-49ea-4e4c-998a-e960a01ded22)
 
 ## Video del proyecto
 https://youtube.com/shorts/Tq1q-pjVk6E?si=2f69EDsErEAf6kPU
